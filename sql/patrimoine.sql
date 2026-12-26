@@ -1,5 +1,3 @@
--- Base du mini-projet : 7 tables + jeu d'essai
--- Attention : réimporter ce script efface les données existantes
 CREATE DATABASE IF NOT EXISTS patrimoine CHARACTER SET utf8mb4;
 USE patrimoine;
 SET NAMES utf8mb4;

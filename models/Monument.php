@@ -3,7 +3,6 @@ class Monument extends Modele
 {
     protected $table = 'monument';
 
-    // Partie commune des requêtes qui affichent des cartes ou des détails
     private $selection = "SELECT m.id, m.titre, m.description, m.categorie_id, v.nom AS ville,
         p.nom AS pays, p.code_iso, c.nom AS categorie,
         (SELECT chemin FROM image WHERE monument_id = m.id ORDER BY id LIMIT 1) AS img
@@ -12,7 +11,6 @@ class Monument extends Modele
         JOIN pays p ON v.pays_id = p.id
         JOIN categorie c ON m.categorie_id = c.id";
 
-    // Chaque filtre est ignoré quand il vaut 0 ou vide
     private $filtres = " WHERE (? = 0 OR v.pays_id = ?) AND (? = 0 OR m.ville_id = ?)
         AND (? = 0 OR m.categorie_id = ?) AND (? = '' OR m.titre LIKE ? OR m.description LIKE ?)";
 

@@ -1,5 +1,4 @@
 <?php
-// Contrôleur : catalogue avec filtres, tri et pagination
 require_once 'includes/config.php';
 $monumentModel = new Monument($cnx);
 

@@ -1,5 +1,4 @@
 <?php
-// Contrôleur : accueil
 require_once 'includes/config.php';
 $monumentModel = new Monument($cnx);
 $imageModel = new Image($cnx);

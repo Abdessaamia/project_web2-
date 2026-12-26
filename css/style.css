@@ -12,7 +12,6 @@ ul { list-style: none; }
 main { flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.2rem; }
 section { margin-bottom: 4rem; }
 
-/* En-tête avec frise de zellige */
 .entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;
           padding: 1rem 5% 1.4rem; background-color: var(--nuit); background-repeat: repeat-x;
           background-image: linear-gradient(45deg, var(--or) 25%, var(--vert) 25% 50%, #fff 50% 75%, var(--bleu) 75%);
@@ -30,7 +29,6 @@ nav a { padding: .35rem .9rem; border-radius: 30px; text-decoration: none; }
 .pied .logo { justify-content: center; }
 .pied a { color: var(--or); }
 
-/* Accueil */
 .hero { width: 100vw; margin: -2.5rem 0 0 calc(50% - 50vw); min-height: 620px; display: flex; align-items: center;
         padding: 4rem 6%; background: linear-gradient(90deg, rgba(16, 31, 69, .92) 20%, rgba(16, 31, 69, .1) 75%),
         url("../images/hero.jpg") center bottom / cover; }
@@ -49,7 +47,6 @@ nav a { padding: .35rem .9rem; border-radius: 30px; text-decoration: none; }
                    background: linear-gradient(transparent, rgba(16, 31, 69, .95)); }
 .categories strong { display: block; font: 1.3rem Georgia, serif; }
 
-/* Boutons */
 .bouton, button { display: inline-block; background: var(--vert); color: #fff; border: 0; border-radius: 30px;
                   padding: .7rem 1.5rem; font: 600 1rem "Segoe UI", Arial, sans-serif; cursor: pointer; text-decoration: none; }
 .bouton:hover, button:hover { filter: brightness(1.12); }
@@ -58,7 +55,6 @@ nav a { padding: .35rem .9rem; border-radius: 30px; text-decoration: none; }
 button.danger { background: #b03a2e; }
 :focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
 
-/* Cartes en arche */
 .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.8rem; }
 .carte { background: #fff; border-radius: 150px 150px 16px 16px; overflow: hidden; text-align: center;
          box-shadow: 0 6px 18px rgba(16, 31, 69, .1); transition: transform .25s, box-shadow .25s; }
@@ -69,7 +65,6 @@ button.danger { background: #b03a2e; }
 .carte h3 { font-size: 1.3rem; margin: .2rem 0; }
 .etiquette { display: inline-block; color: var(--vert); font-size: .85rem; font-weight: 600; }
 
-/* Galerie et fiche */
 .mosaique { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; }
 .mosaique img { width: 100%; height: 220px; object-fit: cover; border-radius: 14px; transition: filter .25s; }
 .mosaique img:hover { filter: brightness(1.08) saturate(1.15); }
@@ -79,7 +74,6 @@ button.danger { background: #b03a2e; }
 .fiche > * { flex: 1 1 340px; }
 .principale { height: 540px; object-fit: cover; border-radius: 260px 260px 16px 16px; }
 
-/* Formulaires et tableaux */
 .filtres, .formulaire { background: #fff; border-radius: 16px; box-shadow: 0 6px 18px rgba(16, 31, 69, .08); }
 .filtres { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; padding: 1.3rem; margin-bottom: 1.5rem; }
 .filtres label { flex: 1 1 180px; }
@@ -118,7 +112,6 @@ th, td { border-bottom: 1px solid var(--trait); padding: .75rem; text-align: lef
     .entete { justify-content: center; }
 }
 
-/* Barre de navigation toujours visible */
 .entete { position: sticky; top: 0; z-index: 5; }
 
 .erreur-texte, small { display: block; font-weight: 400; font-size: .9rem; }

@@ -11,7 +11,6 @@ class Utilisateur extends Modele
         return mysqli_stmt_execute($s);
     }
 
-    // Retourne le compte si le mot de passe est correct, sinon null
     public function verifier($login, $mdp)
     {
         $s = mysqli_prepare($this->cnx, "SELECT id, login, mot_de_passe FROM utilisateur WHERE login = ?");

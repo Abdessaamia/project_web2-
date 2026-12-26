@@ -1,10 +1,14 @@
 <?php
 require_once '../includes/config.php';
 $base = '../';
+/* $base kanst3mloh bach nwslo les dessiers li kikono kharjin 3la dossier li khdamin 3lih
+matalan kona f includes/footer.php odrna f src dyal script/script js wla css script.js le navigateur 
+ghadi i9lb nfns dossier li hna fih ghir lien complet ghadi ikon project_web2/admin/script/script.js 
+oscript normalement f dossier akhor f project_web2 min kandiro $base = '../' kiwli lien complet 
+project_web2/script/script.js okanl9aw dossier js dyalna */
 $erreur = '';
 $utilisateurModel = new Utilisateur($cnx);
 
-// Par sécurité, la page se bloque dès qu'un compte existe
 if ($utilisateurModel->compter() > 0) {
     retour('login.php', "Un compte administrateur existe déjà.", 'erreur');
 }

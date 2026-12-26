@@ -6,7 +6,6 @@ $imageModel = new Image($cnx);
 if (isset($_POST['id'])) {
     $id = (int)post('id');
     if (post('action') === 'supprimer') {
-        // Mémoriser les fichiers avant la suppression en cascade
         $fichiers = $imageModel->getParMonument($id);
         if (!$monumentModel->supprimer($id)) {
             retour('monuments.php', "La suppression a échoué.", 'erreur');
@@ -31,7 +30,6 @@ if (isset($_POST['id'])) {
     retour('monuments.php', $ok ? "Monument enregistré." : "L'enregistrement a échoué.", $ok ? 'ok' : 'erreur');
 }
 
-// Formulaire : vide (ajout) ou rempli (modification)
 $m = ['id' => 0, 'titre' => '', 'description' => '', 'categorie_id' => 0, 'ville_id' => 0];
 $id = (int)get('id');
 if ($id) {

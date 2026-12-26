@@ -20,7 +20,6 @@ if (isset($_POST['id'])) {
     retour('categories.php', $ok ? "Catégorie enregistrée." : "Ce nom existe déjà.", $ok ? 'ok' : 'erreur');
 }
 
-// Première ligne vide : formulaire d'ajout
 $lignesForm = [['id' => 0, 'nom' => '', 'description' => '']];
 foreach ($categorieModel->getTous() as $l) { $lignesForm[] = $l; }
 $titrePage = 'Catégories';

@@ -6,7 +6,6 @@ $xml = new SimpleXMLElement('<?xml version="1.0" encoding="UTF-8"?><catalogue/>'
 foreach ($monuments as $m) {
     $n = $xml->addChild("monument");
     $n->addAttribute("id", $m['id']);
-    // htmlspecialchars : addChild n'échappe pas le caractère &
     $n->addChild("titre", htmlspecialchars($m['titre']));
     $n->addChild("description", htmlspecialchars($m['description']));
     $n->addChild("ville", htmlspecialchars($m['ville']));

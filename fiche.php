@@ -1,5 +1,4 @@
 <?php
-// Contrôleur : fiche d'un monument
 require_once 'includes/config.php';
 $monumentModel = new Monument($cnx);
 $imageModel = new Image($cnx);

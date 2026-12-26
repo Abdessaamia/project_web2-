@@ -30,7 +30,6 @@ class Image extends Modele
         return mysqli_stmt_execute($s);
     }
 
-    // Supprime le fichier du dossier images/ (appelé depuis admin/)
     public function effacerFichier($chemin)
     {
         if ($chemin !== 'images/default.jpg' && file_exists('../' . $chemin)) {

@@ -1,4 +1,3 @@
-// 1. Validation du formulaire de contact : une erreur sous chaque champ
 function verifier(champ, minimum, message) {
     let valeur = document.getElementById(champ).value.trim();
     let valide = valeur.length >= minimum;
@@ -15,7 +14,7 @@ if (formContact) {
         let sujet = verifier("sujet", 3, "Sujet : 3 caractères minimum.");
         let contenu = verifier("contenu", 10, "Message : 10 caractères minimum.");
         if (!nom || !email || !sujet || !contenu) {
-            evenement.preventDefault(); // bloque l'envoi
+            evenement.preventDefault();
         }
     });
 
@@ -27,7 +26,6 @@ if (formContact) {
     compter();
 }
 
-// 2. Liste des villes selon le pays choisi
 let choixPays = document.getElementById("filtre-pays");
 let choixVille = document.getElementById("filtre-ville");
 
@@ -47,7 +45,6 @@ if (choixPays && choixVille) {
     majVilles();
 }
 
-// 3. Confirmation avant suppression
 let formulaires = document.querySelectorAll("form.confirmer");
 for (let i = 0; i < formulaires.length; i++) {
     formulaires[i].addEventListener("submit", function (evenement) {
@@ -57,7 +54,6 @@ for (let i = 0; i < formulaires.length; i++) {
     });
 }
 
-// 4. Lightbox : clic pour agrandir, Échap pour fermer, flèches pour naviguer
 let images = document.querySelectorAll(".zoom");
 let boite = document.getElementById("lightbox");
 let courant = 0;

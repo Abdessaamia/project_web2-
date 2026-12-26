@@ -1,5 +1,4 @@
 <?php
-// Classe mère de tous les modèles : la connexion et les traitements communs
 abstract class Modele
 {
     protected $cnx;
@@ -10,7 +9,6 @@ abstract class Modele
         $this->cnx = $cnx;
     }
 
-    // Exécute un SELECT préparé et retourne toutes les lignes
     protected function lignes($stmt)
     {
         if (!mysqli_stmt_execute($stmt)) {
@@ -24,7 +22,6 @@ abstract class Modele
         return $tab;
     }
 
-    // $this->table est fixée dans chaque classe fille (jamais saisie par l'utilisateur)
     public function compter()
     {
         $s = mysqli_prepare($this->cnx, "SELECT COUNT(*) AS n FROM $this->table");
